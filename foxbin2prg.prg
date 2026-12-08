@@ -27690,6 +27690,10 @@ Define Class CL_DBF_RECORD As CL_CUS_BASE
 * - added code parse out deleted records.
 *   deleted records should only occur if calling method sends them, so we just accept
 
+* 2026-12-08 ddTech 
+* memo field conversion: inside CDATA only ']]>' ends the memo.
+* I had issues with memos of wwHelpBuilder files (*.hbp) that hold HTML like notes
+
 		Lparameters tcLine, taCodeLines, I, tnCodeLines, toFields, tl_DBF_BinChar_Base64
 
 		#If .F.
@@ -27697,7 +27701,7 @@ Define Class CL_DBF_RECORD As CL_CUS_BASE
 		#Endif
 
 		Try
-				Local llBloqueEncontrado, lcFieldName, lcValue, luValue, llOneLineOnly, loEx As Exception ;
+				Local llBloqueEncontrado, lcFieldName, lcValue, luValue, llOneLineOnly, loEx As Exception, llCData ;
 					, loField As CL_DBF_FIELD Of 'FOXBIN2PRG.PRG'
 				Store '' To lcFieldName, lcValue
 
@@ -27786,8 +27790,11 @@ Define Class CL_DBF_RECORD As CL_CUS_BASE
 												Else
 * Si el memo es multi-línea, leer hasta encontrar el final ']]>' del CDATA.
 													luValue = ''
+													*-- 2026-12-08 Changed by ddTech 
+													*-- Patch: inside CDATA only ']]>' ends the memo
+													llCData = (Atc('<![CDATA[', lcValue) > 0)	
 													Do While Not Empty(lcValue)
-														If ']]>' $ tcLine Or '</' + lcFieldName + '>' $ tcLine Then
+														If ']]>' $ tcLine Or (Not llCData And '</' + lcFieldName + '>' $ tcLine) Then
 															luValue = .Decode(lcValue, .T.)
 															Exit
 														Else
