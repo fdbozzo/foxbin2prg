@@ -68,6 +68,8 @@ ENDWITH
 
 WITH loProject
 	*<ProjectProperties>
+	.SetMain(lcCurdir + 'filename_caps.prg')
+
 	.Debug = .T.
 	.Encrypted = .F.
 	*<.CmntStyle = 1 />
