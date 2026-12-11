@@ -28,6 +28,7 @@ _**Note:** you can click on the version number for downloading this version from
 | Rel.Date | Developer | Version | Details |
 | - | - | - | - |
 | 2026/12/11 | ToniKoehler | [v1.21.08](https://github.com/fdbozzo/foxbin2prg/releases/tag/v1.21.08) | **Bug Fix**: Empty method of a member object is kept on the way back to the binary, an empty class method is dropped. #141 (ToniKoehler) |
+| | ddTech | | **Bug Fix**: Bug in ReCreate_FoxBin2Prg.prg #143 (ddTech)<br /> This is not an issue using of FoxBin2Prg, just development. |
 | 2026/11/13 | LScheffler | [v1.21.07](https://github.com/fdbozzo/foxbin2prg/releases/tag/v1.21.07) | **Enhancement**: New modern icon.<br/>https://github.com/fdbozzo/foxbin2prg/pull/138 (ToniKoehler) |
 | | | | **Bug Fix**: Losing PROTECTED and HIDDEN attribute on empty custom methods.<br/> https://github.com/fdbozzo/foxbin2prg/pull/137 (ToniKoehler)<br/>**Note:** This might rewrite text files of otherwise untouched classes. |
 | 2026/10/24 | LScheffler | [v1.21.06](https://github.com/fdbozzo/foxbin2prg/releases/tag/v1.21.06) | **Bug Fix**: Leftover Debugmessage  #133 (ToniKoehler) |

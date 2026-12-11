@@ -17,7 +17,9 @@ CD "path_to_FoxBin2Prg"
 *This uses a special configuration
 DO ReCreate_FoxBin2Prg.prg
 ```   
-**Note: Do not run FoxBin2Prg.prg directly.**
+**Note: Do not run FoxBin2Prg.prg directly.**   
+**Note:** It is intended that there will be an error around _TESTS_ folder. A file could not be recreated because its per-dbf-configuration _dbf.cfg_ is set this way.
+The message says, FoxBin2Prg is doing this well. The message might no be at optimum, but this is the way the system runs. Feel free to add a besser message.
 
 ---
 If you like to value my work, support the Geeks at 
@@ -190,4 +192,4 @@ If you like to see Fernando's blog, or value his work:
 - [![DONATE!](http://www.pngall.com/wp-content/uploads/2016/05/PayPal-Donate-Button-PNG-File-180x100.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=fdbozzo%40gmail%2ecom&amp;lc=ES&amp;item_name=FoxBin2Prg&amp;item_number=FoxBin2Prg&amp;currency_code=USD&amp;bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) 
 
 ----
-Last changed: _2026/11/13_ ![Picture](./docs/pictures/vfpxpoweredby_alternative.gif)
+Last changed: _2026/12/11_ ![Picture](./docs/pictures/vfpxpoweredby_alternative.gif)

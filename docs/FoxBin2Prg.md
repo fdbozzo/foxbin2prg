@@ -43,7 +43,7 @@ CD "path_to_FoxBin2Prg"
 DO ReCreate_FoxBin2Prg.prg
 ```   
 **Note: Do not run FoxBin2Prg.prg directly.**   
-**Note:** It is intended that there will be an error about _TESTS\FXUResults.db2_. This file could not be recreated because its per-dbf-configuration in _TESTS\FXUResults.dbf.cfg_ is set this way.
+**Note:** It is intended that there will be an error around _TESTS_ folder. A file could not be recreated because its per-dbf-configuration _dbf.cfg_ is set this way.
 The message says, FoxBin2Prg is doing this well. The message might no be at optimum, but this is the way the system runs. Feel free to add a besser message.
 
 ## Requirements
@@ -119,4 +119,4 @@ See [Configuration](./FoxBin2Prg_Settings.md) for more information about configu
 This project is part of [VFPX](https://vfpx.github.io/).
 
 ----
-Last changed: _2026/06/21_ ![Picture](./pictures/vfpxpoweredby_alternative.gif)
+Last changed: _2026/12/11_ ![Picture](./pictures/vfpxpoweredby_alternative.gif)

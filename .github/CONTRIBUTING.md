@@ -70,7 +70,7 @@ CD "path_to_FoxBin2Prg"
 DO ReCreate_FoxBin2Prg.prg
 ```   
 **Note: Do not run FoxBin2Prg.prg directly.**   
-**Note: There might be an FoxBin2Prg error around _tests\datos_readonly\vw_local_encuestas_. This is intended.
+**Note: There might be an FoxBin2Prg error around _TESTS_ folder. This is intended.
 The file is in the test suit and is intended to create an error for testing purposes.**   
 1. Do your changes   
 2. On top of _FoxBin2Prg.prg_ there are two version numbers:   
@@ -102,7 +102,7 @@ CD "path_to_FoxBin2Prg"
 DO Create_FoxBin2Prg.prg
 ```   
 **Note: Do not run FoxBin2Prg.prg directly.**   
-**Note: There might be an FoxBin2Prg error around _tests\datos_readonly\vw_local_encuestas.tbf_. This is intended.
+**Note: There might be an FoxBin2Prg error around _TESTS_ folder. This is intended.
 The file is in the test suit and is intended to create an error for testing purposes. This does not create a problem.   
 If you do not see this, it's just your config.**   
 13. **The following steps are not neccesary, if you use  [VPXDeployment](#using-vfpxdeployment) to create a new version that is applicable for Thor use.**   
@@ -149,4 +149,4 @@ In special:
 Thanks
 
 ----
-Last changed: _2026/11/13_ ![Picture](../docs/pictures/vfpxpoweredby_alternative.gif)
+Last changed: _2026/12/11_ ![Picture](../docs/pictures/vfpxpoweredby_alternative.gif)
