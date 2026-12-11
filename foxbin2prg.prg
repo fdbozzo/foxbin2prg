@@ -353,6 +353,7 @@
 * 23/10/2026	Oportorr	v1.21.06	Bug Fix: Reports with structure before VFP9 can not be converted, test fails (Oportorr https://github.com/fdbozzo/foxbin2prg/pull/135)
 * 02/10/2026	LScheffler	v1.21.07	Bug Fix: Losing PROTECTED and HIDDEN attribute on empty custom methods (ToniKoehler https://github.com/fdbozzo/foxbin2prg/pull/137)
 * 13/11/2026	LScheffler	v1.21.07	Enhancement: New EXE icon (ToniKoehler)
+* 11/12/2026	ToniKoehler	v1.21.08	Bug Fix: Empty method of a member object is kept on the way back to the binary, an empty class method is dropped #141 (ToniKoehler)
 
 * </HISTORIAL DE CAMBIOS Y NOTAS IMPORTANTES>
 *
@@ -545,7 +546,8 @@
 * 22/06/2026	LScheffler			Bug REPORT v1.21.05	Creating config without target fails. #130 (LScheffler)
 * 23/10/2026	LScheffler			Bug REPORT v1.21.05 Leftover Debugmessage  #133 (ToniKoehler)
 * 23/10/2026	Oportorr			Bug REPORT v1.21.05	Reports with structure before VFP9 can not be converted, test fails (Oportorr https://github.com/fdbozzo/foxbin2prg/pull/135)
-* 02/10/2026	LScheffler			Bug REPORT v1.21.06Losing PROTECTED and HIDDEN attribute on empty custom methods (ToniKoehler https://github.com/fdbozzo/foxbin2prg/pull/137)
+* 02/10/2026	LScheffler			Bug REPORT v1.21.06 Losing PROTECTED and HIDDEN attribute on empty custom methods (ToniKoehler https://github.com/fdbozzo/foxbin2prg/pull/137)
+* 11/12/2026	ToniKoehler			Bug REPORT v1.21.07 Empty method of a member object is kept on the way back to the binary, an empty class method is dropped #141 (ToniKoehler)
 
 * </TESTEO Y REPORTE DE BUGS (AGRADECIMIENTOS)>
 *
@@ -10273,6 +10275,7 @@ Define Class c_conversor_prg_a_bin As c_conversor_base
 			loProcedure	= .Null.
 			loProcedure	= toObjeto._Procedures(m.I)
 
+*ToniKoehler: 2026/11/24
 *-- PROCEDURE and ENDPROC without a line in between are dropped, as in classMethods2Memo.
 *-- Otherwise an empty method of a member object would override the code of its class.
 			If loProcedure._ProcLine_Count = 0 Then
